@@ -128,3 +128,6 @@ cython_debug/
 # LogWhisperer cache
 .logwhisperer_cache/
 whisper_cache.db
+
+# Claude Code
+CLAUDE.md

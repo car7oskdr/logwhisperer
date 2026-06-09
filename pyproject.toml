@@ -34,10 +34,13 @@ Issues = "https://github.com/car7oskdr/logwhisperer/issues"
 Documentation = "https://github.com/car7oskdr/logwhisperer#readme"
 
 [project.scripts]
-logwhisperer = "logwhisperer:main"
+logwhisperer = "logwhisperer.logwhisperer:main"
 
-[tool.uv]
-dev-dependencies = [
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[dependency-groups]
+dev = [
     "pytest>=7.0.0",
     "black>=23.0.0",
     "ruff>=0.1.0",
